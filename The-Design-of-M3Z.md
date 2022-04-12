@@ -1,5 +1,8 @@
+# Design Problem / Opportunity
+Makers should be able to take advantage of 3d printing technology to complete builds without having to design their own basic parts. Designers of functional 3D printed parts should have a standardized system to allow for enhanced versatility of parts through universal compatibility. Students and other makers of all backgrounds should be able to construct simple and moderately complex machines quickly and cheaply. 
+
 # Design Specs, Approach, and Layout
-## Desigh Specs: A printable build system that is both expansive and accessible.
+## Design Specs: A printable build system that is both expansive and accessible.
 
 * **Expansive:** this system should truly be used to _build anything._ Standardized, general purpose structural pieces form the skeleton of a build, and customized brackets, mounting plates, and other transition pieces make it easy to incorporate off-the-shelf components into a build.
 
