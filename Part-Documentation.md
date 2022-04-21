@@ -1,4 +1,5 @@
 # Structure
+All the structural pieces described here should be thought of as basic forms that can be resized and modified as needed. A host of different sizes of each part are provided in the part library as STL files, and the source .SCAD files can be used to generate parts of any size desired. 
 
 ## Plate 
 
@@ -24,3 +25,8 @@ There are six non-trivial ways to construct a 3D-printable form by removing the 
 
 #### Corner
 ![Corner Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Corner/Corner%20Example%20Image.png)
+
+***
+
+#### Cee
+![Cee Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Cee/Cee%20Example%20Image.png)
