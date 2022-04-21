@@ -30,3 +30,8 @@ There are six non-trivial ways to construct a 3D-printable form by removing the 
 
 #### Cee
 ![Cee Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Cee/Cee%20Example%20Image.png)
+
+***
+
+#### Vee
+![Vee Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Vee/Vee%20Example%20Image.png)
