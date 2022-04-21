@@ -13,3 +13,4 @@ There are six non-trivial ways to construct a 3D-printable form by removing the 
 ***
 
 #### Sofa
+![Sofa Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Sofa/Sofa%20Example%20Image.png)
