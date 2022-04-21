@@ -19,3 +19,8 @@ There are six non-trivial ways to construct a 3D-printable form by removing the 
 
 #### Tube
 ![Tube Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Tube/Tube%20Example%20Image.png)
+
+***
+
+#### Corner
+![Corner Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Corner/Corner%20Example%20Image.png)
