@@ -4,6 +4,11 @@ All the structural pieces described here should be thought of as basic forms tha
 ## Plate 
 
 ### Flats
+####Flat
+![Flat Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Flat/Flat%20Example%20Image.png)
+
+*** 
+
 ### Shells
 Shell structural pieces take the form of thin "shells" around an imaginary 10n mm x 10m mm x 10h mm cube, where n, m, and h are whole numbers. Their default wall thickness is 2.5mm, but thicknesses of 5mm, 7.5mm, or even 10mm may be used if needed. The intended consequence of shell pieces enveloping an imaginary rectangular prism with whole number side lengths is so that solid pieces can fit perfectly inside shell pieces. For example, a 2x2x2 solid cube part would fit perfectly inside a 2x2x2 bin part. 
 
