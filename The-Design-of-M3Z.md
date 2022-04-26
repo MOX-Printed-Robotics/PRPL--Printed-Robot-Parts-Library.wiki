@@ -16,7 +16,7 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 
 * Off-the-shelf components should be used in lieu of 3D-printed components whenever it is economical to do so.The classic example is the 3D-printed omnidirectional wheel. One could in theory 3D-print and assemble an omnidirectional wheel, but commercially available ones are so cheap and perform so much better than printed wheels that there is no compelling reason to design printable ones. Rather, if necessary a printed transition piece should be designed to bridge between this off-the-shelf component and M3Z structural pieces. 
 
-* Transition pieces should connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. The second option is preferable not because it performs better but because it is simpler and more robust.
+* Transition pieces should connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. The second option is preferable because it performs better and is simpler and more robust.
 
 ## Layout: specific design choices that define the system
 
