@@ -45,5 +45,6 @@ There are six non-trivial ways to construct a 3D-printable form by removing the 
 ## Solid
 #### quickStick
 ![quickStick Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Solid/quickStick%20Example%20Image.png)
+
 #### quickFrame
 ![quickFrame Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Solid/quickFrame%20Example%20Image.png)
