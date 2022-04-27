@@ -10,16 +10,15 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 
 ## Approach: design guidelines used to meet specs
 
-* **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials.
+* **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials. When a particular function could be achieved better and/or more economically by an off-the-shelf component, there is no compelling reason to 3D print a component to perform that function.
 
-* The set of structural pieces should be parsimonious: Each piece should be simple and versatile, and there should be only a very limited number of them. It may be tempting to design bespoke structural parts for particular use cases, but it is preferable to use simple, versatile parts for the sake of re-usability and to ensure accessibility of the part system as a whole, even if it is less efficient or elegant to do so.
+* **Maximize reusability, simplicity, and versatility**. Each piece should be simple and versatile, and there should be only a very limited number of them. It may be tempting to design bespoke structural parts for particular use cases, but it is preferable to use simple, versatile parts for the sake of re-usability and to ensure accessibility of the part system as a whole, even if it is less efficient or elegant to do so. 
 
-* Off-the-shelf components should be used in lieu of 3D-printed components whenever it is economical to do so.The classic example is the 3D-printed omnidirectional wheel. One could in theory 3D-print and assemble an omnidirectional wheel, but commercially available ones are so cheap and perform so much better than printed wheels that there is no compelling reason to design printable ones. Rather, if necessary a printed transition piece should be designed to bridge between this off-the-shelf component and M3Z structural pieces. 
 
-* Transition pieces should connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. The second option is preferable because it performs better and is simpler and more robust.
 
 ## Layout: specific design choices that define the system
 
+* All parts and processes must hold safety paramount, and parts designed to do harm to humans or other animals are strictly prohibited.
 * Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
 
 * 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.  
@@ -30,9 +29,9 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 
 * Structural or bridge pieces may have rectangular pockets into which a M3 machine screw nut can be inserted, such that the nut cannot rotate within the pocket. A machine screw can be screwed into these captive nuts from outside the part, making joining parts easier and more versatile.
 
-* Components such as wheels and gears can be fastened to a 3mm round rod using either a M3 machine screw or an M3 grub screw as a set screw. 3mm round rods should have flat spots ground into them using a hand file.
+* Wheels and gears can be fastened to a 3mm round rod using either an M3 machine screw or an M3 grub screw as a set screw. Wheels and gears have nut pockets near the center bore for this set screw. 3mm round rods should have flat spots ground into them wherever a wheel or gear is attached, which can be achieved using a hand file.
 
-
+* Transition pieces connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. The second option is preferable because it performs better and is simpler and more robust.
 
  
 
