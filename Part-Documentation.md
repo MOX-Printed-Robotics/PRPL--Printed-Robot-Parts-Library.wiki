@@ -3,7 +3,6 @@ All the structural pieces described here should be thought of as basic forms tha
 
 ## Plate 
 
-### Flats
 #### Flat
 ![Flat Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Flat/Flat%20Example%20Image.png)
 
