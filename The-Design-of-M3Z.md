@@ -10,15 +10,15 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 
 ## Approach: design guidelines used to meet specs
 
+* **Do no harm**. Parts and processes should be designed with safety first in mind. Parts or assemblies designed to do harm to humans or other animals are strictly prohibited. Off-the-shelf components should not be attached, modified, or used in ways that contravene their intended purpose or associated safety practices. Parts and processes should also be designed to minimize their environmental impact.
+
 * **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials. When a particular function could be achieved better and/or more economically by an off-the-shelf component, there is no compelling reason to 3D print a component to perform that function.
 
 * **Maximize reusability, simplicity, and versatility**. Each piece should be simple and versatile, and there should be only a very limited number of them. It may be tempting to design bespoke structural parts for particular use cases, but it is preferable to use simple, versatile parts for the sake of re-usability and to ensure accessibility of the part system as a whole, even if it is less efficient or elegant to do so. 
 
 
-
 ## Layout: specific design choices that define the system
 
-* All parts and processes must hold safety paramount, and parts designed to do harm to humans or other animals are strictly prohibited.
 * Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
 
 * 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.  
