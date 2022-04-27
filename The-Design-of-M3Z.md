@@ -4,13 +4,13 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 # Design Specs, Approach, and Layout
 ## Design Specs: A printable build system that is both expansive and accessible.
 
-* **Expansive:** this system should truly be used to _build anything._ Standardized, general purpose structural pieces form the skeleton of a build, and customized brackets, mounting plates, and other transition pieces make it easy to incorporate off-the-shelf components into a build.
+* **Expansive:** this system should truly be used to _build anything._ 
 
-* **Accessible:** Anyone around the world should be able to contribute to, customize, and access this system. Printable part files should be shared freely, and editable part files should be shared in formats accessible to free, open-source software.
+* **Accessible:** Anyone around the world should be able to contribute to, customize, access, and make use of this system.
 
 ## Approach: design guidelines used to meet specs
 
-* Embrace both the capabilities and constraints of 3D printing technology. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common 3D printers and printed materials.
+* **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials.
 
 * The set of structural pieces should be parsimonious: Each piece should be simple and versatile, and there should be only a very limited number of them. It may be tempting to design bespoke structural parts for particular use cases, but it is preferable to use simple, versatile parts for the sake of re-usability and to ensure accessibility of the part system as a whole, even if it is less efficient or elegant to do so.
 
