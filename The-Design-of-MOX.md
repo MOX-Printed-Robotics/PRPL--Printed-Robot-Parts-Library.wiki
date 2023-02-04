@@ -1,14 +1,11 @@
-# Design Problem / Opportunity
-Makers should be able to take advantage of 3d printing technology to complete builds without having to design their own basic parts. Designers of functional 3D printed parts should have a standardized system to allow for enhanced versatility of parts through universal compatibility. Students and other makers of all backgrounds should be able to construct simple and moderately complex machines quickly and cheaply. 
+# Design Opportunities
+
+The task of building test rigs, machines, props, robots and other assemblies from 3D-printed components is made much easier if a collection of re-usable printed parts is built up over time. When more and more parts are added to the collection, fewer and fewer new parts are needed with each successive build. This reduces build time and expenses, and provides a way for objects created this way to be reused rather than being put into the waste stream.
+
+This opportunity to improve 3D printing workflows for students, makers, and hobbyists is what prompted the creation of MOX.
 
 
-# Design Specs: A printable build system that is both expansive and accessible.
-
-* **Expansive:** this system should truly be used to _build anything._ 
-
-* **Accessible:** Anyone around the world should be able to contribute to, customize, access, and make use of this system.
-
-# Approach: design guidelines used to meet specs
+# Approach: 
 
 * **Do no harm**. Parts and processes should be designed with safety first in mind. Parts or assemblies designed to do harm to humans or other animals are strictly prohibited. Off-the-shelf components should not be attached, modified, or used in ways that contravene their intended purpose or associated safety practices. Parts and processes should also be designed to minimize their environmental impact.
 
@@ -17,7 +14,9 @@ Makers should be able to take advantage of 3d printing technology to complete bu
 * **Maximize reusability, simplicity, and versatility**. Each piece should be simple and versatile, and there should be only a very limited number of them. It may be tempting to design bespoke structural parts for particular use cases, but it is preferable to use simple, versatile parts for the sake of re-usability and to ensure accessibility of the part system as a whole, even if it is less efficient or elegant to do so. 
 
 
-# Layout: specific design choices that define the system
+# Layout: 
+
+* There are several scales at which a 3D-printed part system may be expected to operate, from tiny maze-navigating robots to kitchen-table sized scientific test rigs. Therefore it is useful to have separate part systems for separate contexts. We have chosen to achieve this by creating several related part systems based on the different sizes of metric fasteners. The MO2 system uses 2mm machine screws as its primary joining method, the MO3 system used 3mm machine screws, and so on. Each successive system is designed to withstand larger loads and interface with larger off-the-shelf components.
 
 * Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
 
