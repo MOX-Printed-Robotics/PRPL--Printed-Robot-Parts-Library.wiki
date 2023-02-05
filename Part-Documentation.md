@@ -6,7 +6,7 @@ All the structural pieces described here should be thought of as basic forms tha
 ### Flat
 Flat structural pieces are flat plates with 3mm holes laid out on a grid. They have several different forms.
 
-#### solidFlat
+#### flatSolid
 ![Flat Example Image](https://github.com/M3Z-Robotics/M3Z-part-library/blob/master/Part%20Library/Structure/Plate/Flat/Flat%20Example%20Image.png)
 
 *** 
