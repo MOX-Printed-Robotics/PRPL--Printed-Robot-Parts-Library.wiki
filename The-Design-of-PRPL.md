@@ -16,7 +16,7 @@ This opportunity to improve 3D printing workflows for students, makers, and hobb
 
 # Layout: 
 
-* **Strucural** **Functional** **Transition**
+* Parts fall into three categories: **Strucural,** **Functional,** and **Transition.**
 * Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
 
 * 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.  
