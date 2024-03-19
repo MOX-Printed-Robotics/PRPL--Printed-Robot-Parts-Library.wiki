@@ -16,14 +16,13 @@ This opportunity to improve 3D printing workflows for students, makers, and hobb
 
 # Layout: 
 
-* Parts fall into three categories: **Strucural,** **Functional,** and **Transition.**
-* Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
+* Parts fall into three categories: **Strucure,** **Function,** and **Transition.**
 
-* 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.  
+* **Structure** parts can have different morphologies, including **plate** and **solid.** Plate components include both flat and shell pieces, where the walls are multiples of 2.5 mm in thickness, i.e. 2.5 mm, 5 mm, 7.5 mm. Shell pieces are portions of a shell **outside** a 10n mm x 10p mm x 10q mm rectangular prism, where n, p, and q are whole numbers. Solid components are made up of 10n mm x 10p mm x 10q mm rectangular prisms or multiple of these prisms joined together.
 
-* Structural pieces have two primary morphologies: plate and solid. Plate components include both flat and shell pieces, where the walls are multiples of 2.5 mm in thickness, i.e. 2.5 mm, 5 mm, 7.5 mm. Shell pieces are portions of a shell **outside** a 10n mm x 10p mm x 10q mm rectangular prism, where n, p, and q are whole numbers. Solid components are made up of 10n mm x 10p mm x 10q mm rectangular prisms or multiple of these prisms joined together.
+* **Structure** parts have 3mm holes laid out on a 10mm grid. These holes are used for through-bolt joining with standard M3 machine screws, and as bushings for 3mm round rods. A 3D printed 3mm hole can be effectively smoothed by spinning a 3mm round rod in it with a power drill. The result is a bushing with surprisingly low friction and slop. 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.
 
-* Structural pieces have 3mm holes laid out on a 10mm grid. These holes are used for through-bolt joining with standard M3 machine screws, and as bushings for 3mm round rods. To reduce friction, holes can be smoothed by rotating a 3mm round rod and moving it back and forth in a hole using a power drill. 
+* Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.  
 
 * Structural or bridge pieces may have rectangular pockets into which a M3 machine screw nut can be inserted, such that the nut cannot rotate within the pocket. A machine screw can be screwed into these captive nuts from outside the part, making joining parts easier and more versatile.
 
