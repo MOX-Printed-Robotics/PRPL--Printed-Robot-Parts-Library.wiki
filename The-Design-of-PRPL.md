@@ -9,7 +9,7 @@ This opportunity to improve 3D printing workflows for students, makers, and hobb
 
 * **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials. When a particular function could be achieved better and/or more economically by an off-the-shelf component, there is no compelling reason to 3D print a component to perform that function.
 
-* **Maximize reusability through simplicity and versatility**. Instead of designing highly tailored parts for each successive build, where possible we use assemblies of simple, reusable parts. 
+* **Maximize reusability through simplicity and versatility**. Instead of designing highly tailored parts for individual use cases, where possible we use assemblies of simple, reusable parts. 
 
 
 # Layout: 
