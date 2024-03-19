@@ -1,3 +1,7 @@
+# Overview
+
+PRPL stands for Printed Robot Parts Library. It is a free and open-source collection of 3D-printable parts designed and shared as openSCAD code files. These OpenSCAD code files can be used to generate STL files using the free OpenSCAD desktop application available from openscad.org. STL files are also available directly in the PRPL library. 
+
 # Design Opportunities
 
 The task of building test rigs, machines, props, robots and other assemblies from 3D-printed components is made much easier if a collection of re-usable printed parts is built up over time. When more and more parts are added to the collection, fewer and fewer new parts are needed with each successive build. This reduces build time and expenses, and provides a way for objects created this way to be reused rather than being put into the waste stream.
