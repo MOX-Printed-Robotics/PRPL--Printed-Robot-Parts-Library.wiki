@@ -2,7 +2,7 @@
 
 The task of building test rigs, machines, props, robots and other assemblies from 3D-printed components is made much easier if a collection of re-usable printed parts is built up over time. When more and more parts are added to the collection, fewer and fewer new parts are needed with each successive build. This reduces build time and expenses, and provides a way for objects created this way to be reused rather than being put into the waste stream.
 
-This opportunity to improve 3D printing workflows for students, makers, and hobbyists is what prompted the creation of MOX.
+This opportunity to improve 3D printing workflows for students, makers, and hobbyists is what prompted the creation of PRPL.
 
 
 # Approach: 
@@ -16,8 +16,6 @@ This opportunity to improve 3D printing workflows for students, makers, and hobb
 
 # Layout: 
 
-* There are several scales at which a 3D-printed part system may be expected to operate, from tiny maze-navigating robots to kitchen-table sized scientific test rigs. Therefore it is useful to have separate part systems for separate contexts. We have chosen to achieve this by creating several related part systems based on the different sizes of metric fasteners. The MO2 system uses 2mm machine screws as its primary joining method, the MO3 system used 3mm machine screws, and so on. Each successive system is designed to withstand larger loads and interface with larger off-the-shelf components.
-
 * Parametric (editable) part files are written in OpenSCAD, a script-based CAD language built on C++. Printable files are shared as STL files.
 
 * 10 mm is considered a whole unit. It is understood that if the size of a part is described as "one by two by four," then what is meant is the part is 10mm x 20mm x 40mm. 2.5 mm is the smallest sub-unit for the dimensions of all parts. Wherever possible, the outer dimensions of a part should align with a 2.5mm 3D grid. This way, parts can be stacked or layered when assembled and line up properly.  
@@ -30,7 +28,7 @@ This opportunity to improve 3D printing workflows for students, makers, and hobb
 
 * Wheels and gears can be fastened to a 3mm round rod using either an M3 machine screw or an M3 grub screw as a set screw. Wheels and gears have nut pockets near the center bore for this set screw. 3mm round rods should have flat spots ground into them wherever a wheel or gear is attached, which can be achieved using a hand file.
 
-* Transition pieces connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. The second option is preferable because it performs better and is simpler and more robust.
+* Transition pieces connect to off-the-shelf components using the intended mounting hardware and method. For example, to make a transition piece for a mini servo motor, we could make a clamshell-like printed case that snugly encloses it. Or we could make a mounting plate with holes aligned to the servo's mount holes. We choose the second option because it is consistent with the mounting arrangement intended by the motor's design.
 
  
 
