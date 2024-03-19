@@ -9,14 +9,14 @@ The task of building test rigs, machines, props, robots and other assemblies fro
 This opportunity to improve 3D printing workflows for students, makers, and hobbyists is what prompted the creation of PRPL.
 
 
-# Approach: 
+# Approach
 
 * **Embrace both the capabilities and constraints of 3D printing technology**. Parts should be highly printable. The strength and dimensional precision requirements placed on a part should not exceed the capability of common FFF 3D printers and materials. When a particular function could be achieved better and/or more economically by an off-the-shelf component, there is no compelling reason to 3D print a component to perform that function.
 
 * **Maximize reusability through simplicity and versatility**. Instead of designing highly tailored parts for individual use cases, where possible we use assemblies of simple, reusable parts. 
 
 
-# Layout: 
+# Layout
 
 * Parts fall into three categories: **Strucure,** **Function,** and **Transition.**
 
